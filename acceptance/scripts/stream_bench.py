@@ -111,7 +111,11 @@ def main():
         full = res.pop("_assistant_content", "") or "好的"
         messages.append({"role": "assistant", "content": full})
         out_turns.append(res)
-    print(json.dumps({"turns": out_turns}, ensure_ascii=False))
+    payload = json.dumps({"turns": out_turns}, ensure_ascii=False)
+    if len(sys.argv) > 2:
+        with open(sys.argv[2], "w", encoding="utf-8") as f:
+            f.write(payload)
+    print(payload)
 
 
 if __name__ == "__main__":

@@ -32,8 +32,8 @@ Write-Host "[NOVEL] ready=$ready load=$([math]::Round(((Get-Date)-$t0).TotalSeco
 if (-not $ready) { exit 1 }
 $sampler = Start-Process powershell -ArgumentList @('-NoProfile', '-ExecutionPolicy', 'Bypass', '-File', (Join-Path $Root 'tests\metrics_sampler.ps1'), '-ServerPid', "$($sp.Id)", '-OutCsv', $csv, '-DurationSec', '3600') -PassThru -WindowStyle Hidden
 Start-Sleep -Seconds 1
-$out = & python (Join-Path $Root 'tests\stream_bench.py') $SpecFile 2>&1 | Out-String
-$out | Out-File -FilePath $OutFile -Encoding utf8
+$null = & python (Join-Path $Root 'tests\stream_bench.py') $SpecFile $OutFile 2>&1
+$out = Get-Content -Raw -Encoding UTF8 $OutFile
 try { Stop-Process -Id $sampler.Id -Force -ErrorAction SilentlyContinue } catch {}
 & (Join-Path $Root "scripts\stop_server.ps1") -Port $Port | Out-Null
 $json = $out | ConvertFrom-Json
