@@ -1,0 +1,58 @@
+{
+  "tag": "thinking-c32k-ub128-ncmoe0-faon-kvq8_0",
+  "mode": "thinking",
+  "ctx": 32768,
+  "ub": 128,
+  "ncmoe": 0,
+  "fa": "on",
+  "kv": "q8_0",
+  "started": "2026-12-17T13:41:28",
+  "status": "ok",
+  "error": null,
+  "load_seconds": 10.6,
+  "vram_ded_peak_mb": 13912.0,
+  "gpu_shared_peak_mb": 442.0,
+  "adapter_ded_peak_mb": 14829.0,
+  "ws_peak_mb": 14216.0,
+  "avail_min_mb": 8344.0,
+  "committed_peak_mb": 30275.0,
+  "pages_in_peak": 257.0,
+  "models": [
+    "C:\\Project\\Qwen\\models\\Qwen4-35B-A3B-Uncensored-GSQ-RCO-Q2_K_XL-00001-of-00002.gguf"
+  ],
+  "short_chat": {
+    "content_chars": 129,
+    "reasoning_chars": 136,
+    "content_head": "**思考：** 在通常的自然数/十进制算术中，\"1+1\"即把一个单位和另一个单位合并计数，得到 2。（若换成特定情境，比如二进制仍是 2，布尔代数中 1 OR 1 = 1，字符串拼接则为 \"11\"，但默认按算术理解。）\n\n**结论：** 1",
+    "timings": {
+      "cache_n": 0,
+      "prompt_n": 40,
+      "prompt_ms": 904.932,
+      "prompt_per_token_ms": 22.6233,
+      "prompt_per_second": 44.20221629912524,
+      "predicted_n": 120,
+      "predicted_ms": 1946.15,
+      "predicted_per_token_ms": 16.35420168067227,
+      "predicted_per_second": 61.146365901908894
+    }
+  },
+  "long_fill": {
+    "prompt_chars": 11501,
+    "wall_seconds": 7.8,
+    "content_head": "收到",
+    "timings": {
+      "cache_n": 13,
+      "prompt_n": 6479,
+      "prompt_ms": 7586.915,
+      "prompt_per_token_ms": 1.1710009260688379,
+      "prompt_per_second": 853.9702896368286,
+      "predicted_n": 13,
+      "predicted_ms": 178.386,
+      "predicted_per_token_ms": 14.865499999999999,
+      "predicted_per_second": 67.26985301537117
+    }
+  },
+  "reasoning_present": true,
+  "server_pid": 3800,
+  "finished": "2026-12-17T13:41:57"
+}

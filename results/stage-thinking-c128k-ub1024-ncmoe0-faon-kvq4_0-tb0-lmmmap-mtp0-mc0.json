@@ -1,0 +1,60 @@
+{
+  "tag": "thinking-c128k-ub1024-ncmoe0-faon-kvq4_0-tb0-lmmmap-mtp0-mc0",
+  "mode": "thinking",
+  "ctx": 131072,
+  "ub": 1024,
+  "ncmoe": 0,
+  "fa": "on",
+  "kv": "q4_0",
+  "tb": 0,
+  "load_mode": "mmap",
+  "started": "2026-12-17T14:23:59",
+  "status": "ok",
+  "error": null,
+  "load_seconds": 10.6,
+  "vram_ded_peak_mb": 14751.0,
+  "gpu_shared_peak_mb": 588.0,
+  "adapter_ded_peak_mb": 15614.0,
+  "ws_peak_mb": 14407.0,
+  "avail_min_mb": 7750.0,
+  "committed_peak_mb": 31801.0,
+  "pages_in_peak": 551.0,
+  "models": [
+    "C:\\Project\\Qwen\\models\\Qwen4-35B-A3B-Uncensored-GSQ-RCO-Q2_K_XL-00001-of-00002.gguf"
+  ],
+  "short_chat": {
+    "content_chars": 212,
+    "reasoning_chars": 890,
+    "content_head": "**西湖四季**\n\n杭州西湖，四季皆有其动人之处。\n\n春日，苏堤春晓。堤上桃红柳绿，桃花灼灼如霞，柳丝拂水含烟，莺啼处处。漫步堤上，湖风微暖，远山如洗，整座西湖都浸在嫩绿与粉白之间，生机盎然。\n\n夏日，曲院风荷。接天莲叶无穷碧，映日荷花别样",
+    "timings": {
+      "cache_n": 0,
+      "prompt_n": 40,
+      "prompt_ms": 912.518,
+      "prompt_per_token_ms": 22.81295,
+      "prompt_per_second": 43.83475175284214,
+      "predicted_n": 600,
+      "predicted_ms": 7608.549,
+      "predicted_per_token_ms": 12.702085141903172,
+      "predicted_per_second": 78.72723169687151
+    }
+  },
+  "long_fill": {
+    "prompt_chars": 45901,
+    "wall_seconds": 11.8,
+    "content_head": "收到",
+    "timings": {
+      "cache_n": 13,
+      "prompt_n": 25829,
+      "prompt_ms": 11594.754,
+      "prompt_per_token_ms": 0.44890448720430526,
+      "prompt_per_second": 2227.645364446714,
+      "predicted_n": 13,
+      "predicted_ms": 189.97,
+      "predicted_per_token_ms": 15.830833333333333,
+      "predicted_per_second": 63.16786861083329
+    }
+  },
+  "reasoning_present": true,
+  "server_pid": 3804,
+  "finished": "2026-12-17T14:24:38"
+}

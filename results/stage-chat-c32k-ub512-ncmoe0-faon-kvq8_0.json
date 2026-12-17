@@ -1,0 +1,58 @@
+{
+  "tag": "chat-c32k-ub512-ncmoe0-faon-kvq8_0",
+  "mode": "chat",
+  "ctx": 32768,
+  "ub": 512,
+  "ncmoe": 0,
+  "fa": "on",
+  "kv": "q8_0",
+  "started": "2026-12-17T13:49:48",
+  "status": "ok",
+  "error": null,
+  "load_seconds": 10.7,
+  "vram_ded_peak_mb": 13924.0,
+  "gpu_shared_peak_mb": 439.0,
+  "adapter_ded_peak_mb": 14809.0,
+  "ws_peak_mb": 13915.0,
+  "avail_min_mb": 8177.0,
+  "committed_peak_mb": 30414.0,
+  "pages_in_peak": 0.0,
+  "models": [
+    "C:\\Project\\Qwen\\models\\Qwen4-35B-A3B-Uncensored-GSQ-RCO-Q2_K_XL-00001-of-00002.gguf"
+  ],
+  "short_chat": {
+    "content_chars": 9,
+    "reasoning_chars": 0,
+    "content_head": "1 + 1 = 2",
+    "timings": {
+      "cache_n": 0,
+      "prompt_n": 34,
+      "prompt_ms": 941.931,
+      "prompt_per_token_ms": 27.70385294117647,
+      "prompt_per_second": 36.09606223810449,
+      "predicted_n": 9,
+      "predicted_ms": 703.881,
+      "predicted_per_token_ms": 87.985125,
+      "predicted_per_second": 11.365557530321176
+    }
+  },
+  "long_fill": {
+    "prompt_chars": 11501,
+    "wall_seconds": 3.2,
+    "content_head": "收到",
+    "timings": {
+      "cache_n": 13,
+      "prompt_n": 6479,
+      "prompt_ms": 3164.329,
+      "prompt_per_token_ms": 0.4883977465658281,
+      "prompt_per_second": 2047.5114945380203,
+      "predicted_n": 3,
+      "predicted_ms": 39.694,
+      "predicted_per_token_ms": 19.847,
+      "predicted_per_second": 50.38544868242052
+    }
+  },
+  "reasoning_present": false,
+  "server_pid": 9120,
+  "finished": "2026-12-17T13:50:11"
+}

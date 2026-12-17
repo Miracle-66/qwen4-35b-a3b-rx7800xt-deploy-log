@@ -1,0 +1,60 @@
+{
+  "tag": "thinking-c256k-ub1024-ncmoe0-faon-kvq4_0-tb0-lmmmap-mtp0",
+  "mode": "thinking",
+  "ctx": 262144,
+  "ub": 1024,
+  "ncmoe": 0,
+  "fa": "on",
+  "kv": "q4_0",
+  "tb": 0,
+  "load_mode": "mmap",
+  "started": "2026-12-17T14:20:33",
+  "status": "ok",
+  "error": null,
+  "load_seconds": 10.7,
+  "vram_ded_peak_mb": 14951.0,
+  "gpu_shared_peak_mb": 1719.0,
+  "adapter_ded_peak_mb": 15801.0,
+  "ws_peak_mb": 15748.0,
+  "avail_min_mb": 6365.0,
+  "committed_peak_mb": 33147.0,
+  "pages_in_peak": 423.0,
+  "models": [
+    "C:\\Project\\Qwen\\models\\Qwen4-35B-A3B-Uncensored-GSQ-RCO-Q2_K_XL-00001-of-00002.gguf"
+  ],
+  "short_chat": {
+    "content_chars": 259,
+    "reasoning_chars": 806,
+    "content_head": "**西湖四时**\n\n杭州西湖之美，不在一季，而在四时流转，各有风骨。\n\n春日，苏堤春晓。桃红柳绿夹岸而生，烟笼六桥，燕雀掠波，苏堤immers在薄雾里，柔媚如画卷初展。花港观鱼的牡丹次第开放，游人穿行于香径之间。\n\n夏日，曲院风荷。接天莲叶",
+    "timings": {
+      "cache_n": 0,
+      "prompt_n": 40,
+      "prompt_ms": 992.524,
+      "prompt_per_token_ms": 24.8131,
+      "prompt_per_second": 40.30129246244927,
+      "predicted_n": 600,
+      "predicted_ms": 11813.351,
+      "predicted_per_token_ms": 19.721787979966614,
+      "predicted_per_second": 50.705341778128826
+    }
+  },
+  "long_fill": {
+    "prompt_chars": 91789,
+    "wall_seconds": 158.4,
+    "content_head": "收到",
+    "timings": {
+      "cache_n": 13,
+      "prompt_n": 51641,
+      "prompt_ms": 158029.408,
+      "prompt_per_token_ms": 3.0601539087159426,
+      "prompt_per_second": 326.7809495306089,
+      "predicted_n": 13,
+      "predicted_ms": 328.629,
+      "predicted_per_token_ms": 27.38575,
+      "predicted_per_second": 36.515341007640835
+    }
+  },
+  "reasoning_present": true,
+  "server_pid": 6480,
+  "finished": "2026-12-17T14:23:43"
+}

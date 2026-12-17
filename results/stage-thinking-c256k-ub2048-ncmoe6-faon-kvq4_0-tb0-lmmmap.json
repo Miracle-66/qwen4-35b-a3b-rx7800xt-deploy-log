@@ -1,0 +1,60 @@
+{
+  "tag": "thinking-c256k-ub2048-ncmoe6-faon-kvq4_0-tb0-lmmmap",
+  "mode": "thinking",
+  "ctx": 262144,
+  "ub": 2048,
+  "ncmoe": 6,
+  "fa": "on",
+  "kv": "q4_0",
+  "tb": 0,
+  "load_mode": "mmap",
+  "started": "2026-12-17T14:10:42",
+  "status": "ok",
+  "error": null,
+  "load_seconds": 10.6,
+  "vram_ded_peak_mb": 14938.0,
+  "gpu_shared_peak_mb": 1283.0,
+  "adapter_ded_peak_mb": 15812.0,
+  "ws_peak_mb": 15191.0,
+  "avail_min_mb": 7067.0,
+  "committed_peak_mb": 32838.0,
+  "pages_in_peak": 435.0,
+  "models": [
+    "C:\\Project\\Qwen\\models\\Qwen4-35B-A3B-Uncensored-GSQ-RCO-Q2_K_XL-00001-of-00002.gguf"
+  ],
+  "short_chat": {
+    "content_chars": 117,
+    "reasoning_chars": 294,
+    "content_head": "**思考：** 在十进制算术中，1 加 1 表示把两个单位合并成一个总量，按自然数的加法定义（后继运算），结果是 2。若换成二进制则写作 10，布尔\"或\"运算下为 1，但常规数学语境默认指前者。\n\n**结论：** 1 + 1 = 2。",
+    "timings": {
+      "cache_n": 0,
+      "prompt_n": 40,
+      "prompt_ms": 1094.309,
+      "prompt_per_token_ms": 27.357725,
+      "prompt_per_second": 36.55274698462683,
+      "predicted_n": 163,
+      "predicted_ms": 4153.081,
+      "predicted_per_token_ms": 25.636302469135803,
+      "predicted_per_second": 39.00718526799742
+    }
+  },
+  "long_fill": {
+    "prompt_chars": 91789,
+    "wall_seconds": 66.4,
+    "content_head": "收到",
+    "timings": {
+      "cache_n": 13,
+      "prompt_n": 51641,
+      "prompt_ms": 66093.569,
+      "prompt_per_token_ms": 1.2798661722274938,
+      "prompt_per_second": 781.3316905310409,
+      "predicted_n": 13,
+      "predicted_ms": 306.385,
+      "predicted_per_token_ms": 25.532083333333333,
+      "predicted_per_second": 39.16640827716762
+    }
+  },
+  "reasoning_present": true,
+  "server_pid": 19700,
+  "finished": "2026-12-17T14:12:12"
+}

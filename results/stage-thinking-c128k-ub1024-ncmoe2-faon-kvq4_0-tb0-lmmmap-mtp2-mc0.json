@@ -1,0 +1,64 @@
+{
+  "tag": "thinking-c128k-ub1024-ncmoe2-faon-kvq4_0-tb0-lmmmap-mtp2-mc0",
+  "mode": "thinking",
+  "ctx": 131072,
+  "ub": 1024,
+  "ncmoe": 2,
+  "fa": "on",
+  "kv": "q4_0",
+  "tb": 0,
+  "load_mode": "mmap",
+  "started": "2026-12-17T14:24:55",
+  "status": "ok",
+  "error": null,
+  "load_seconds": 10.6,
+  "vram_ded_peak_mb": 15025.0,
+  "gpu_shared_peak_mb": 964.0,
+  "adapter_ded_peak_mb": 15840.0,
+  "ws_peak_mb": 15338.0,
+  "avail_min_mb": 6662.0,
+  "committed_peak_mb": 33139.0,
+  "pages_in_peak": 1092.0,
+  "models": [
+    "C:\\Project\\Qwen\\models\\Qwen4-35B-A3B-Uncensored-GSQ-RCO-Q2_K_XL-00001-of-00002.gguf"
+  ],
+  "short_chat": {
+    "content_chars": 0,
+    "reasoning_chars": 1149,
+    "content_head": "",
+    "timings": {
+      "cache_n": 0,
+      "prompt_n": 40,
+      "prompt_ms": 1186.054,
+      "prompt_per_token_ms": 29.65135,
+      "prompt_per_second": 33.7252772639357,
+      "predicted_n": 600,
+      "predicted_ms": 13089.183,
+      "predicted_per_token_ms": 21.851724540901504,
+      "predicted_per_second": 45.76297848383661,
+      "draft_n": 655,
+      "draft_n_accepted": 271
+    }
+  },
+  "long_fill": {
+    "prompt_chars": 27565,
+    "wall_seconds": 12.6,
+    "content_head": "收到",
+    "timings": {
+      "cache_n": 13,
+      "prompt_n": 15515,
+      "prompt_ms": 12382.274,
+      "prompt_per_token_ms": 0.7980840476957782,
+      "prompt_per_second": 1253.0008623617923,
+      "predicted_n": 15,
+      "predicted_ms": 205.026,
+      "predicted_per_token_ms": 14.644714285714286,
+      "predicted_per_second": 68.2840225142177,
+      "draft_n": 10,
+      "draft_n_accepted": 9
+    }
+  },
+  "reasoning_present": true,
+  "server_pid": 11024,
+  "finished": "2026-12-17T14:25:40"
+}

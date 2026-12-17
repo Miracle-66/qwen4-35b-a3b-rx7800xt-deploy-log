@@ -1,0 +1,58 @@
+{
+  "tag": "thinking-c256k-ub128-ncmoe6-faon-kvq4_0",
+  "mode": "thinking",
+  "ctx": 262144,
+  "ub": 128,
+  "ncmoe": 6,
+  "fa": "on",
+  "kv": "q4_0",
+  "started": "2026-12-17T13:46:53",
+  "status": "ok",
+  "error": null,
+  "load_seconds": 10.6,
+  "vram_ded_peak_mb": 14326.0,
+  "gpu_shared_peak_mb": 469.0,
+  "adapter_ded_peak_mb": 15173.0,
+  "ws_peak_mb": 13990.0,
+  "avail_min_mb": 8482.0,
+  "committed_peak_mb": 30940.0,
+  "pages_in_peak": 86.0,
+  "models": [
+    "C:\\Project\\Qwen\\models\\Qwen4-35B-A3B-Uncensored-GSQ-RCO-Q2_K_XL-00001-of-00002.gguf"
+  ],
+  "short_chat": {
+    "content_chars": 122,
+    "reasoning_chars": 232,
+    "content_head": "**思考：** 在十进制算术中，1 与 1 相加，计数单位相同（都是“个”），合并后为 2。\n\n**结论：** 1 + 1 = 2。\n\n（附注：若在二进制下也是 2，写作 10；若指“一滴水加一滴水”，可能仍是一团水——但通常数学答案是 2",
+    "timings": {
+      "cache_n": 0,
+      "prompt_n": 40,
+      "prompt_ms": 1073.414,
+      "prompt_per_token_ms": 26.83535,
+      "prompt_per_second": 37.26428013795236,
+      "predicted_n": 139,
+      "predicted_ms": 3616.061,
+      "predicted_per_token_ms": 26.203340579710147,
+      "predicted_per_second": 38.16307302338097
+    }
+  },
+  "long_fill": {
+    "prompt_chars": 91789,
+    "wall_seconds": 124.3,
+    "content_head": "收到",
+    "timings": {
+      "cache_n": 13,
+      "prompt_n": 51641,
+      "prompt_ms": 123950.241,
+      "prompt_per_token_ms": 2.4002292945527777,
+      "prompt_per_second": 416.626862387464,
+      "predicted_n": 13,
+      "predicted_ms": 296.914,
+      "predicted_per_token_ms": 24.742833333333333,
+      "predicted_per_second": 40.41574327919869
+    }
+  },
+  "reasoning_present": true,
+  "server_pid": 13296,
+  "finished": "2026-12-17T13:49:21"
+}

@@ -1,0 +1,60 @@
+{
+  "tag": "thinking-c64k-ub1024-ncmoe0-faon-kvq8_0-tb0-lmnone-mtp0",
+  "mode": "thinking",
+  "ctx": 65536,
+  "ub": 1024,
+  "ncmoe": 0,
+  "fa": "on",
+  "kv": "q8_0",
+  "tb": 0,
+  "load_mode": "none",
+  "started": "2026-12-17T14:19:02",
+  "status": "ok",
+  "error": null,
+  "load_seconds": 8.6,
+  "vram_ded_peak_mb": 14565.0,
+  "gpu_shared_peak_mb": 1199.0,
+  "adapter_ded_peak_mb": 15431.0,
+  "ws_peak_mb": 1617.0,
+  "avail_min_mb": 20233.0,
+  "committed_peak_mb": 32304.0,
+  "pages_in_peak": 939.0,
+  "models": [
+    "C:\\Project\\Qwen\\models\\Qwen4-35B-A3B-Uncensored-GSQ-RCO-Q2_K_XL-00001-of-00002.gguf"
+  ],
+  "short_chat": {
+    "content_chars": 141,
+    "reasoning_chars": 957,
+    "content_head": "西湖之美，在于四季各异，一年之内各有可观。\n\n春日，苏堤春晓最为动人。六堤烟柳朦胧，桃红间绿，柳浪闻莺处莺声婉转，湖面泛起细碎金光，仿佛整座山水都在苏醒。\n\n夏来，曲院风荷十里飘香。接天莲叶无穷碧，映日荷花别样红。雨打荷叶如珍珠滚落，蝉声与",
+    "timings": {
+      "cache_n": 0,
+      "prompt_n": 40,
+      "prompt_ms": 912.735,
+      "prompt_per_token_ms": 22.818375,
+      "prompt_per_second": 43.82433017250352,
+      "predicted_n": 600,
+      "predicted_ms": 7497.938,
+      "predicted_per_token_ms": 12.51742570951586,
+      "predicted_per_second": 79.88863071420435
+    }
+  },
+  "long_fill": {
+    "prompt_chars": 22957,
+    "wall_seconds": 5.8,
+    "content_head": "收到",
+    "timings": {
+      "cache_n": 13,
+      "prompt_n": 12923,
+      "prompt_ms": 5625.024,
+      "prompt_per_token_ms": 0.4352723051922928,
+      "prompt_per_second": 2297.4124199292305,
+      "predicted_n": 13,
+      "predicted_ms": 181.931,
+      "predicted_per_token_ms": 15.160916666666667,
+      "predicted_per_second": 65.95907239557854
+    }
+  },
+  "reasoning_present": true,
+  "server_pid": 20768,
+  "finished": "2026-12-17T14:19:33"
+}

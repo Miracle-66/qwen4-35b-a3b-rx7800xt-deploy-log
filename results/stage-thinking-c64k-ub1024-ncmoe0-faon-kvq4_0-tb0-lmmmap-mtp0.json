@@ -1,0 +1,60 @@
+{
+  "tag": "thinking-c64k-ub1024-ncmoe0-faon-kvq4_0-tb0-lmmmap-mtp0",
+  "mode": "thinking",
+  "ctx": 65536,
+  "ub": 1024,
+  "ncmoe": 0,
+  "fa": "on",
+  "kv": "q4_0",
+  "tb": 0,
+  "load_mode": "mmap",
+  "started": "2026-12-17T14:19:53",
+  "status": "ok",
+  "error": null,
+  "load_seconds": 10.6,
+  "vram_ded_peak_mb": 14168.0,
+  "gpu_shared_peak_mb": 555.0,
+  "adapter_ded_peak_mb": 15032.0,
+  "ws_peak_mb": 14148.0,
+  "avail_min_mb": 7771.0,
+  "committed_peak_mb": 31136.0,
+  "pages_in_peak": 594.0,
+  "models": [
+    "C:\\Project\\Qwen\\models\\Qwen4-35B-A3B-Uncensored-GSQ-RCO-Q2_K_XL-00001-of-00002.gguf"
+  ],
+  "short_chat": {
+    "content_chars": 268,
+    "reasoning_chars": 823,
+    "content_head": "杭州西湖，四时之景各异，各有其美。\n\n春日，苏堤春晓。桃红柳绿夹岸相间，六桥烟柳笼纱，黄莺婉转啼鸣于枝头。游人漫步堤上，如在画中行。\n\n夏日，曲院风荷。接天莲叶无穷碧，映日荷花别样红。满湖荷香四溢，蜻蜓点水，泛舟其间，烦暑尽消。\n\n秋日，平",
+    "timings": {
+      "cache_n": 0,
+      "prompt_n": 40,
+      "prompt_ms": 890.623,
+      "prompt_per_token_ms": 22.265575000000002,
+      "prompt_per_second": 44.912381557628756,
+      "predicted_n": 600,
+      "predicted_ms": 7518.444,
+      "predicted_per_token_ms": 12.551659432387313,
+      "predicted_per_second": 79.67074038191946
+    }
+  },
+  "long_fill": {
+    "prompt_chars": 22957,
+    "wall_seconds": 5.8,
+    "content_head": "收到",
+    "timings": {
+      "cache_n": 13,
+      "prompt_n": 12923,
+      "prompt_ms": 5614.141,
+      "prompt_per_token_ms": 0.43443016327478134,
+      "prompt_per_second": 2301.865948860209,
+      "predicted_n": 13,
+      "predicted_ms": 182.694,
+      "predicted_per_token_ms": 15.224499999999999,
+      "predicted_per_second": 65.68360208873855
+    }
+  },
+  "reasoning_present": true,
+  "server_pid": 16880,
+  "finished": "2026-12-17T14:20:25"
+}

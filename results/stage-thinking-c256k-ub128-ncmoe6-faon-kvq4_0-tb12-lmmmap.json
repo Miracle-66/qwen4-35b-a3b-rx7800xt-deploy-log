@@ -1,0 +1,60 @@
+{
+  "tag": "thinking-c256k-ub128-ncmoe6-faon-kvq4_0-tb12-lmmmap",
+  "mode": "thinking",
+  "ctx": 262144,
+  "ub": 128,
+  "ncmoe": 6,
+  "fa": "on",
+  "kv": "q4_0",
+  "tb": 12,
+  "load_mode": "mmap",
+  "started": "2026-12-17T14:05:13",
+  "status": "ok",
+  "error": null,
+  "load_seconds": 10.7,
+  "vram_ded_peak_mb": 14327.0,
+  "gpu_shared_peak_mb": 469.0,
+  "adapter_ded_peak_mb": 15197.0,
+  "ws_peak_mb": 13957.0,
+  "avail_min_mb": 8305.0,
+  "committed_peak_mb": 31313.0,
+  "pages_in_peak": 464.0,
+  "models": [
+    "C:\\Project\\Qwen\\models\\Qwen4-35B-A3B-Uncensored-GSQ-RCO-Q2_K_XL-00001-of-00002.gguf"
+  ],
+  "short_chat": {
+    "content_chars": 124,
+    "reasoning_chars": 74,
+    "content_head": "**思考：** 1+1 是最基础的加法运算，即在自然数系统中把一个单位与另一个单位合并，得到两个单位。\n\n**结论：** 1+1 = 2。（若换语境，比如二进制中写作 1+1=10，或\"一滴水加一滴水\"仍是一滴，但数学上的标准答案是 **2",
+    "timings": {
+      "cache_n": 0,
+      "prompt_n": 40,
+      "prompt_ms": 1163.108,
+      "prompt_per_token_ms": 29.0777,
+      "prompt_per_second": 34.390615488845405,
+      "predicted_n": 127,
+      "predicted_ms": 3417.378,
+      "predicted_per_token_ms": 27.12204761904762,
+      "predicted_per_second": 36.87037254877862
+    }
+  },
+  "long_fill": {
+    "prompt_chars": 91789,
+    "wall_seconds": 127.5,
+    "content_head": "收到",
+    "timings": {
+      "cache_n": 13,
+      "prompt_n": 51641,
+      "prompt_ms": 127122.143,
+      "prompt_per_token_ms": 2.461651459111946,
+      "prompt_per_second": 406.231351842456,
+      "predicted_n": 14,
+      "predicted_ms": 338.305,
+      "predicted_per_token_ms": 26.02346153846154,
+      "predicted_per_second": 38.4268633333826
+    }
+  },
+  "reasoning_present": true,
+  "server_pid": 11736,
+  "finished": "2026-12-17T14:07:44"
+}

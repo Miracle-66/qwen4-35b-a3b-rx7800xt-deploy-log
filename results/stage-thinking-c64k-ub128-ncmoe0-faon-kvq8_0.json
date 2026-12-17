@@ -1,0 +1,58 @@
+{
+  "tag": "thinking-c64k-ub128-ncmoe0-faon-kvq8_0",
+  "mode": "thinking",
+  "ctx": 65536,
+  "ub": 128,
+  "ncmoe": 0,
+  "fa": "on",
+  "kv": "q8_0",
+  "started": "2026-12-17T13:42:05",
+  "status": "ok",
+  "error": null,
+  "load_seconds": 10.6,
+  "vram_ded_peak_mb": 14383.0,
+  "gpu_shared_peak_mb": 445.0,
+  "adapter_ded_peak_mb": 15299.0,
+  "ws_peak_mb": 14224.0,
+  "avail_min_mb": 8366.0,
+  "committed_peak_mb": 30850.0,
+  "pages_in_peak": 252.0,
+  "models": [
+    "C:\\Project\\Qwen\\models\\Qwen4-35B-A3B-Uncensored-GSQ-RCO-Q2_K_XL-00001-of-00002.gguf"
+  ],
+  "short_chat": {
+    "content_chars": 104,
+    "reasoning_chars": 347,
+    "content_head": "**思考：** 在通常的十进制算术中，1 加 1 就是把两个单位合起来，得到两个单位。\n\n（顺带一提，换个语境答案会不同：二进制下写作 10，布尔“或”运算下是 1。）\n\n**结论：** 1 + 1 = 2。",
+    "timings": {
+      "cache_n": 0,
+      "prompt_n": 40,
+      "prompt_ms": 917.202,
+      "prompt_per_token_ms": 22.93005,
+      "prompt_per_second": 43.61089487375736,
+      "predicted_n": 164,
+      "predicted_ms": 2438.188,
+      "predicted_per_token_ms": 14.958208588957056,
+      "predicted_per_second": 66.85292520511133
+    }
+  },
+  "long_fill": {
+    "prompt_chars": 22957,
+    "wall_seconds": 10.2,
+    "content_head": "收到",
+    "timings": {
+      "cache_n": 13,
+      "prompt_n": 12923,
+      "prompt_ms": 10004.475,
+      "prompt_per_token_ms": 0.7741604116691171,
+      "prompt_per_second": 1291.7219544253946,
+      "predicted_n": 13,
+      "predicted_ms": 181.596,
+      "predicted_per_token_ms": 15.133000000000001,
+      "predicted_per_second": 66.0807506773277
+    }
+  },
+  "reasoning_present": true,
+  "server_pid": 6312,
+  "finished": "2026-12-17T13:42:37"
+}

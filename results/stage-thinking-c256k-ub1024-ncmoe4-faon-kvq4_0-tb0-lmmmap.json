@@ -1,0 +1,60 @@
+{
+  "tag": "thinking-c256k-ub1024-ncmoe4-faon-kvq4_0-tb0-lmmmap",
+  "mode": "thinking",
+  "ctx": 262144,
+  "ub": 1024,
+  "ncmoe": 4,
+  "fa": "on",
+  "kv": "q4_0",
+  "tb": 0,
+  "load_mode": "mmap",
+  "started": "2026-12-17T14:12:21",
+  "status": "ok",
+  "error": null,
+  "load_seconds": 10.7,
+  "vram_ded_peak_mb": 15022.0,
+  "gpu_shared_peak_mb": 740.0,
+  "adapter_ded_peak_mb": 15874.0,
+  "ws_peak_mb": 14657.0,
+  "avail_min_mb": 7552.0,
+  "committed_peak_mb": 32296.0,
+  "pages_in_peak": 309.0,
+  "models": [
+    "C:\\Project\\Qwen\\models\\Qwen4-35B-A3B-Uncensored-GSQ-RCO-Q2_K_XL-00001-of-00002.gguf"
+  ],
+  "short_chat": {
+    "content_chars": 127,
+    "reasoning_chars": 323,
+    "content_head": "**思考：**\n在通常的十进制算术中，1 加 1 就是两个单位合并，得到 2。若换个语境则答案不同：二进制下 1+1=10，逻辑“或”运算中 1 OR 1=1，字符串拼接则是\"11\"。不过题目未加特殊说明，应按常规算术理解。\n\n**结论：1",
+    "timings": {
+      "cache_n": 0,
+      "prompt_n": 40,
+      "prompt_ms": 1041.169,
+      "prompt_per_token_ms": 26.029225000000004,
+      "prompt_per_second": 38.41835475316687,
+      "predicted_n": 185,
+      "predicted_ms": 4336.97,
+      "predicted_per_token_ms": 23.570489130434783,
+      "predicted_per_second": 42.42593331288895
+    }
+  },
+  "long_fill": {
+    "prompt_chars": 91789,
+    "wall_seconds": 59.7,
+    "content_head": "收到",
+    "timings": {
+      "cache_n": 13,
+      "prompt_n": 51641,
+      "prompt_ms": 59392.937,
+      "prompt_per_token_ms": 1.1501120621211827,
+      "prompt_per_second": 869.4804905842592,
+      "predicted_n": 14,
+      "predicted_ms": 303.58,
+      "predicted_per_token_ms": 23.35230769230769,
+      "predicted_per_second": 42.82232031095593
+    }
+  },
+  "reasoning_present": true,
+  "server_pid": 8356,
+  "finished": "2026-12-17T14:13:44"
+}

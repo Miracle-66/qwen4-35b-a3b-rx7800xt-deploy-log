@@ -1,0 +1,43 @@
+{
+  "tag": "thinking-c256k-ub128-ncmoe0-faon-kvq8_0",
+  "mode": "thinking",
+  "ctx": 262144,
+  "ub": 128,
+  "ncmoe": 0,
+  "fa": "on",
+  "kv": "q8_0",
+  "started": "2026-12-17T13:44:33",
+  "status": "ok",
+  "error": null,
+  "load_seconds": 10.6,
+  "vram_ded_peak_mb": 14891.0,
+  "gpu_shared_peak_mb": 2568.0,
+  "adapter_ded_peak_mb": 15776.0,
+  "ws_peak_mb": 16065.0,
+  "avail_min_mb": 6233.0,
+  "committed_peak_mb": 33343.0,
+  "pages_in_peak": 224.0,
+  "models": [
+    "C:\\Project\\Qwen\\models\\Qwen4-35B-A3B-Uncensored-GSQ-RCO-Q2_K_XL-00001-of-00002.gguf"
+  ],
+  "short_chat": {
+    "content_chars": 114,
+    "reasoning_chars": 406,
+    "content_head": "**思考：** 在通常的十进制算术里，1 加 1 得到下一个自然数，即 2（可由皮亚诺公理证明）。特殊场景下会有别的写法，比如二进制是 10，逻辑或运算中 1+1=1，但默认问的就是普通加法。\n\n**结论：** 1+1 = 2。",
+    "timings": {
+      "cache_n": 0,
+      "prompt_n": 40,
+      "prompt_ms": 1025.994,
+      "prompt_per_token_ms": 25.649849999999997,
+      "prompt_per_second": 38.986582767540554,
+      "predicted_n": 196,
+      "predicted_ms": 5187.228,
+      "predicted_per_token_ms": 26.60116923076923,
+      "predicted_per_second": 37.59233255218394
+    }
+  },
+  "long_fill": null,
+  "reasoning_present": true,
+  "server_pid": 2408,
+  "finished": "2026-12-17T13:44:58"
+}

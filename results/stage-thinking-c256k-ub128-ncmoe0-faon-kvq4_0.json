@@ -1,0 +1,43 @@
+{
+  "tag": "thinking-c256k-ub128-ncmoe0-faon-kvq4_0",
+  "mode": "thinking",
+  "ctx": 262144,
+  "ub": 128,
+  "ncmoe": 0,
+  "fa": "on",
+  "kv": "q4_0",
+  "started": "2026-12-17T13:45:48",
+  "status": "ok",
+  "error": null,
+  "load_seconds": 10.6,
+  "vram_ded_peak_mb": 14839.0,
+  "gpu_shared_peak_mb": 1017.0,
+  "adapter_ded_peak_mb": 15724.0,
+  "ws_peak_mb": 14569.0,
+  "avail_min_mb": 7769.0,
+  "committed_peak_mb": 31756.0,
+  "pages_in_peak": 2.0,
+  "models": [
+    "C:\\Project\\Qwen\\models\\Qwen4-35B-A3B-Uncensored-GSQ-RCO-Q2_K_XL-00001-of-00002.gguf"
+  ],
+  "short_chat": {
+    "content_chars": 147,
+    "reasoning_chars": 310,
+    "content_head": "**思考：** 在十进制算术中，1 加 1 表示把两个单位合并，得到 2。这是皮亚诺公理体系下的基本结果（2 被定义为 1 的后继）。\n\n**结论：** 1 + 1 = 2。\n\n（附注：若换个语境则不同——二进制中写作 10，逻辑“或”中为",
+    "timings": {
+      "cache_n": 0,
+      "prompt_n": 40,
+      "prompt_ms": 1233.73,
+      "prompt_per_token_ms": 30.84325,
+      "prompt_per_second": 32.422004814667716,
+      "predicted_n": 189,
+      "predicted_ms": 4084.033,
+      "predicted_per_token_ms": 21.72357978723404,
+      "predicted_per_second": 46.03292872511069
+    }
+  },
+  "long_fill": null,
+  "reasoning_present": true,
+  "server_pid": 4072,
+  "finished": "2026-12-17T13:46:12"
+}
