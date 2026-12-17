@@ -1,0 +1,82 @@
+{
+  "tag": "p2-256k-ncmoe6-ub1024",
+  "run": 3,
+  "status": "ok",
+  "bin": "bin",
+  "ctx": 262144,
+  "ub": 1024,
+  "ncmoe": 6,
+  "kv": "q4_0",
+  "prompt_chars": 204416,
+  "load_s": 10.6,
+  "total_wall_s": 105.1,
+  "turns": [
+    {
+      "first_token_s": 86.517,
+      "first_reason_s": 86.517,
+      "first_content_s": 97.411,
+      "end_s": 100.363,
+      "visible_chars": 181,
+      "reason_chars": 1064,
+      "content_head": "这段材料在结构上属于典型的\"单一填充文本\"：全篇由同一句话——\"这是用于上下文长度压力测试的填充文本，内容没有特殊含义，请忽略。\"——机械重复构成，句长固定、字",
+      "prompt_tokens": 115033,
+      "completion_tokens": 512,
+      "server_timings": {
+        "cache_n": 0,
+        "prompt_n": 115033,
+        "prompt_ms": 86464.43,
+        "prompt_per_second": 1330.41,
+        "predicted_n": 512,
+        "predicted_ms": 13844.37,
+        "predicted_per_second": 36.91
+      }
+    },
+    {
+      "first_token_s": 0.846,
+      "first_reason_s": 0.846,
+      "first_content_s": 2.426,
+      "end_s": 2.94,
+      "visible_chars": 34,
+      "reason_chars": 291,
+      "content_head": "同一句式机械重复、无层次无信息增量，仅用于撑开上下文长度的填充文本。",
+      "prompt_tokens": 115178,
+      "completion_tokens": 81,
+      "server_timings": {
+        "cache_n": 115029,
+        "prompt_n": 149,
+        "prompt_ms": 792.07,
+        "prompt_per_second": 188.11,
+        "predicted_n": 81,
+        "predicted_ms": 2092.75,
+        "predicted_per_second": 38.23
+      }
+    },
+    {
+      "first_token_s": 0.563,
+      "first_reason_s": 0.563,
+      "first_content_s": 0.984,
+      "end_s": 1.629,
+      "visible_chars": 40,
+      "reason_chars": 72,
+      "content_head": "全篇系同一句式之机械重复，缺乏层次推进与信息增量，实为撑张上下文长度之填充文本。",
+      "prompt_tokens": 115226,
+      "completion_tokens": 42,
+      "server_timings": {
+        "cache_n": 115174,
+        "prompt_n": 52,
+        "prompt_ms": 486.09,
+        "prompt_per_second": 106.98,
+        "predicted_n": 42,
+        "predicted_ms": 1065.33,
+        "predicted_per_second": 38.49
+      }
+    }
+  ],
+  "vram_ded_peak_mb": 14758.0,
+  "gpu_shared_peak_mb": 644.0,
+  "adapter_ded_peak_mb": 15599.0,
+  "ws_peak_mb": 14207.0,
+  "avail_min_mb": 7888.0,
+  "committed_peak_mb": 31589.0,
+  "pages_in_peak": 457.0
+}

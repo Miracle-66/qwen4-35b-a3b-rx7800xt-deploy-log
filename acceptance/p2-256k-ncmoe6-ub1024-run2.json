@@ -1,0 +1,82 @@
+{
+  "tag": "p2-256k-ncmoe6-ub1024",
+  "run": 2,
+  "status": "ok",
+  "bin": "bin",
+  "ctx": 262144,
+  "ub": 1024,
+  "ncmoe": 6,
+  "kv": "q4_0",
+  "prompt_chars": 204416,
+  "load_s": 10.6,
+  "total_wall_s": 115.0,
+  "turns": [
+    {
+      "first_token_s": 86.461,
+      "first_reason_s": 86.461,
+      "first_content_s": null,
+      "end_s": 100.306,
+      "visible_chars": 0,
+      "reason_chars": 1186,
+      "content_head": "",
+      "prompt_tokens": 115033,
+      "completion_tokens": 512,
+      "server_timings": {
+        "cache_n": 0,
+        "prompt_n": 115033,
+        "prompt_ms": 86406.84,
+        "prompt_per_second": 1331.3,
+        "predicted_n": 512,
+        "predicted_ms": 13843.69,
+        "predicted_per_second": 36.91
+      }
+    },
+    {
+      "first_token_s": 0.926,
+      "first_reason_s": 0.926,
+      "first_content_s": 11.581,
+      "end_s": 12.094,
+      "visible_chars": 34,
+      "reason_chars": 1565,
+      "content_head": "上一条回答只说了「好的」，没有实质要点；需要的话我现在补写这段说明。",
+      "prompt_tokens": 115063,
+      "completion_tokens": 433,
+      "server_timings": {
+        "cache_n": 115029,
+        "prompt_n": 34,
+        "prompt_ms": 863.96,
+        "prompt_per_second": 39.35,
+        "predicted_n": 433,
+        "predicted_ms": 11166.17,
+        "predicted_per_second": 38.69
+      }
+    },
+    {
+      "first_token_s": 0.588,
+      "first_reason_s": 0.588,
+      "first_content_s": 1.83,
+      "end_s": 2.396,
+      "visible_chars": 33,
+      "reason_chars": 225,
+      "content_head": "上一条回答仅以「好的」作答，未呈现实质要点，故此概括尚待补写说明。",
+      "prompt_tokens": 115111,
+      "completion_tokens": 71,
+      "server_timings": {
+        "cache_n": 115059,
+        "prompt_n": 52,
+        "prompt_ms": 519.92,
+        "prompt_per_second": 100.02,
+        "predicted_n": 71,
+        "predicted_ms": 1806.11,
+        "predicted_per_second": 38.76
+      }
+    }
+  ],
+  "vram_ded_peak_mb": 14779.0,
+  "gpu_shared_peak_mb": 643.0,
+  "adapter_ded_peak_mb": 15620.0,
+  "ws_peak_mb": 14403.0,
+  "avail_min_mb": 7900.0,
+  "committed_peak_mb": 31602.0,
+  "pages_in_peak": 479.0
+}

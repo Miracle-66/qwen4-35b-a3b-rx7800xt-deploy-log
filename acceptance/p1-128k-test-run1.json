@@ -1,0 +1,21 @@
+{
+  "tag": "p1-128k-test",
+  "run": 1,
+  "status": "ok",
+  "bin": "bin",
+  "ctx": 131072,
+  "ub": 1024,
+  "ncmoe": 0,
+  "kv": "q4_0",
+  "prompt_chars": 204416,
+  "load_s": 10.6,
+  "total_wall_s": 105.3,
+  "turns": null,
+  "vram_ded_peak_mb": 14885.0,
+  "gpu_shared_peak_mb": 772.0,
+  "adapter_ded_peak_mb": 15734.0,
+  "ws_peak_mb": 14793.0,
+  "avail_min_mb": 7409.0,
+  "committed_peak_mb": 31851.0,
+  "pages_in_peak": 1080.0
+}

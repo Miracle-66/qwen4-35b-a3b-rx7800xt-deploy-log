@@ -1,0 +1,82 @@
+{
+  "tag": "p2-256k-ncmoe5-ub1024",
+  "run": 1,
+  "status": "ok",
+  "bin": "bin",
+  "ctx": 262144,
+  "ub": 1024,
+  "ncmoe": 5,
+  "kv": "q4_0",
+  "prompt_chars": 204416,
+  "load_s": 10.6,
+  "total_wall_s": 120.4,
+  "turns": [
+    {
+      "first_token_s": 94.549,
+      "first_reason_s": 94.549,
+      "first_content_s": 106.051,
+      "end_s": 107.993,
+      "visible_chars": 124,
+      "reason_chars": 1227,
+      "content_head": "**结构特点**  这段材料在结构上极为简单：全文由同一句话——\"这是用于上下文长度压力测试的填充文本，内容没有特殊含义，请忽略\"——逐句并列重复数百次构成，没",
+      "prompt_tokens": 115033,
+      "completion_tokens": 512,
+      "server_timings": {
+        "cache_n": 0,
+        "prompt_n": 115033,
+        "prompt_ms": 94495.87,
+        "prompt_per_second": 1217.33,
+        "predicted_n": 512,
+        "predicted_ms": 13442.81,
+        "predicted_per_second": 38.01
+      }
+    },
+    {
+      "first_token_s": 0.791,
+      "first_reason_s": 0.791,
+      "first_content_s": 4.371,
+      "end_s": 4.927,
+      "visible_chars": 35,
+      "reason_chars": 384,
+      "content_head": "材料由同一句反复并列构成，结构扁平无层次，语言单调整齐，功能重于表意。",
+      "prompt_tokens": 115141,
+      "completion_tokens": 165,
+      "server_timings": {
+        "cache_n": 115029,
+        "prompt_n": 112,
+        "prompt_ms": 734.44,
+        "prompt_per_second": 152.5,
+        "predicted_n": 165,
+        "predicted_ms": 4135.19,
+        "predicted_per_second": 39.66
+      }
+    },
+    {
+      "first_token_s": 0.581,
+      "first_reason_s": 0.581,
+      "first_content_s": 6.512,
+      "end_s": 7.213,
+      "visible_chars": 38,
+      "reason_chars": 459,
+      "content_head": "该文本由同一句式反复并列构成，结构扁平无层次，语言整饬划一，重功能而轻表意。",
+      "prompt_tokens": 115192,
+      "completion_tokens": 264,
+      "server_timings": {
+        "cache_n": 115137,
+        "prompt_n": 55,
+        "prompt_ms": 509.25,
+        "prompt_per_second": 108.0,
+        "predicted_n": 264,
+        "predicted_ms": 6630.96,
+        "predicted_per_second": 39.66
+      }
+    }
+  ],
+  "vram_ded_peak_mb": 14969.0,
+  "gpu_shared_peak_mb": 869.0,
+  "adapter_ded_peak_mb": 15811.0,
+  "ws_peak_mb": 14691.0,
+  "avail_min_mb": 7447.0,
+  "committed_peak_mb": 31941.0,
+  "pages_in_peak": 526.0
+}

@@ -1,0 +1,82 @@
+{
+  "tag": "p2-256k-ncmoe6-ub1024",
+  "run": 1,
+  "status": "ok",
+  "bin": "bin",
+  "ctx": 262144,
+  "ub": 1024,
+  "ncmoe": 6,
+  "kv": "q4_0",
+  "prompt_chars": 204416,
+  "load_s": 10.6,
+  "total_wall_s": 115.7,
+  "turns": [
+    {
+      "first_token_s": 86.355,
+      "first_reason_s": 86.355,
+      "first_content_s": 99.752,
+      "end_s": 100.161,
+      "visible_chars": 30,
+      "reason_chars": 1335,
+      "content_head": "这段材料在结构上极为单纯：全文由同一句话——\"这是用于上下文",
+      "prompt_tokens": 115033,
+      "completion_tokens": 512,
+      "server_timings": {
+        "cache_n": 0,
+        "prompt_n": 115033,
+        "prompt_ms": 86299.03,
+        "prompt_per_second": 1332.96,
+        "predicted_n": 512,
+        "predicted_ms": 13804.67,
+        "predicted_per_second": 37.02
+      }
+    },
+    {
+      "first_token_s": 0.585,
+      "first_reason_s": 0.585,
+      "first_content_s": 5.686,
+      "end_s": 6.303,
+      "visible_chars": 38,
+      "reason_chars": 573,
+      "content_head": "材料系同一填充句反复堆叠，语言中性平实、无修辞变化，功能在于测试上下文长度。",
+      "prompt_tokens": 115079,
+      "completion_tokens": 222,
+      "server_timings": {
+        "cache_n": 115029,
+        "prompt_n": 50,
+        "prompt_ms": 519.76,
+        "prompt_per_second": 96.2,
+        "predicted_n": 222,
+        "predicted_ms": 5717.02,
+        "predicted_per_second": 38.66
+      }
+    },
+    {
+      "first_token_s": 0.599,
+      "first_reason_s": 0.599,
+      "first_content_s": 8.415,
+      "end_s": 9.062,
+      "visible_chars": 36,
+      "reason_chars": 693,
+      "content_head": "该材料系同一填充句反复叠加而成，语体平实无饰，专用于上下文长度压力测试。",
+      "prompt_tokens": 115131,
+      "completion_tokens": 328,
+      "server_timings": {
+        "cache_n": 115075,
+        "prompt_n": 56,
+        "prompt_ms": 521.68,
+        "prompt_per_second": 107.35,
+        "predicted_n": 328,
+        "predicted_ms": 8461.43,
+        "predicted_per_second": 38.65
+      }
+    }
+  ],
+  "vram_ded_peak_mb": 14758.0,
+  "gpu_shared_peak_mb": 643.0,
+  "adapter_ded_peak_mb": 15599.0,
+  "ws_peak_mb": 14575.0,
+  "avail_min_mb": 7660.0,
+  "committed_peak_mb": 31744.0,
+  "pages_in_peak": 552.0
+}

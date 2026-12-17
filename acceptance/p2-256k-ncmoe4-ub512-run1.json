@@ -1,0 +1,82 @@
+{
+  "tag": "p2-256k-ncmoe4-ub512",
+  "run": 1,
+  "status": "ok",
+  "bin": "bin",
+  "ctx": 262144,
+  "ub": 512,
+  "ncmoe": 4,
+  "kv": "q4_0",
+  "prompt_chars": 204416,
+  "load_s": 10.6,
+  "total_wall_s": 132.7,
+  "turns": [
+    {
+      "first_token_s": 113.683,
+      "first_reason_s": 113.683,
+      "first_content_s": 125.579,
+      "end_s": 126.709,
+      "visible_chars": 82,
+      "reason_chars": 1306,
+      "content_head": "**结构特点**  这段材料在结构上属于\"单一句式重复体\"。全文自始至终只由一句话构成——\"这是用于上下文长度压力测试的填充文本，内容没有特殊含义，请忽略\"——",
+      "prompt_tokens": 115033,
+      "completion_tokens": 512,
+      "server_timings": {
+        "cache_n": 0,
+        "prompt_n": 115033,
+        "prompt_ms": 113627.83,
+        "prompt_per_second": 1012.37,
+        "predicted_n": 512,
+        "predicted_ms": 13025.28,
+        "predicted_per_second": 39.23
+      }
+    },
+    {
+      "first_token_s": 0.692,
+      "first_reason_s": 0.692,
+      "first_content_s": 3.425,
+      "end_s": 3.953,
+      "visible_chars": 37,
+      "reason_chars": 345,
+      "content_head": "该回答指出材料是同一句填充语的无限重复，句式单一、语义空洞、风格机械平淡。",
+      "prompt_tokens": 115111,
+      "completion_tokens": 135,
+      "server_timings": {
+        "cache_n": 115029,
+        "prompt_n": 82,
+        "prompt_ms": 622.98,
+        "prompt_per_second": 131.62,
+        "predicted_n": 135,
+        "predicted_ms": 3259.4,
+        "predicted_per_second": 41.11
+      }
+    },
+    {
+      "first_token_s": 0.558,
+      "first_reason_s": 0.558,
+      "first_content_s": 1.074,
+      "end_s": 1.796,
+      "visible_chars": 42,
+      "reason_chars": 107,
+      "content_head": "综上，该材料系同一句填充语句的反复堆叠，句式单一、语义空乏，行文风格趋于机械而平实。",
+      "prompt_tokens": 115161,
+      "completion_tokens": 51,
+      "server_timings": {
+        "cache_n": 115107,
+        "prompt_n": 54,
+        "prompt_ms": 490.03,
+        "prompt_per_second": 110.2,
+        "predicted_n": 51,
+        "predicted_ms": 1236.21,
+        "predicted_per_second": 40.45
+      }
+    }
+  ],
+  "vram_ded_peak_mb": 14992.0,
+  "gpu_shared_peak_mb": 782.0,
+  "adapter_ded_peak_mb": 15828.0,
+  "ws_peak_mb": 14445.0,
+  "avail_min_mb": 7695.0,
+  "committed_peak_mb": 31780.0,
+  "pages_in_peak": 496.0
+}

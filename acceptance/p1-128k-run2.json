@@ -1,0 +1,82 @@
+{
+  "tag": "p1-128k",
+  "run": 2,
+  "status": "ok",
+  "bin": "bin",
+  "ctx": 131072,
+  "ub": 1024,
+  "ncmoe": 0,
+  "kv": "q4_0",
+  "prompt_chars": 204416,
+  "load_s": 10.6,
+  "total_wall_s": 107.1,
+  "turns": [
+    {
+      "first_token_s": 94.237,
+      "first_reason_s": 94.237,
+      "first_content_s": 100.477,
+      "end_s": 101.866,
+      "visible_chars": 165,
+      "reason_chars": 1384,
+      "content_head": "**结构特点**  这段材料在形式上极为单纯：全文是一个不间断的长段落，没有分段、标题、序号或列表，也不含任何数据、引文与图表。其全部内容由同一个句子——\"这是",
+      "prompt_tokens": 115033,
+      "completion_tokens": 512,
+      "server_timings": {
+        "cache_n": 0,
+        "prompt_n": 115033,
+        "prompt_ms": 94178.97,
+        "prompt_per_second": 1221.43,
+        "predicted_n": 512,
+        "predicted_ms": 7630.89,
+        "predicted_per_second": 66.96
+      }
+    },
+    {
+      "first_token_s": 0.558,
+      "first_reason_s": 0.558,
+      "first_content_s": null,
+      "end_s": 2.373,
+      "visible_chars": 0,
+      "reason_chars": 445,
+      "content_head": "",
+      "prompt_tokens": 115163,
+      "completion_tokens": 128,
+      "server_timings": {
+        "cache_n": 115029,
+        "prompt_n": 134,
+        "prompt_ms": 492.19,
+        "prompt_per_second": 272.25,
+        "predicted_n": 128,
+        "predicted_ms": 1814.19,
+        "predicted_per_second": 70.0
+      }
+    },
+    {
+      "first_token_s": 0.82,
+      "first_reason_s": 0.82,
+      "first_content_s": null,
+      "end_s": 2.658,
+      "visible_chars": 0,
+      "reason_chars": 628,
+      "content_head": "",
+      "prompt_tokens": 115192,
+      "completion_tokens": 128,
+      "server_timings": {
+        "cache_n": 115159,
+        "prompt_n": 33,
+        "prompt_ms": 748.6,
+        "prompt_per_second": 44.08,
+        "predicted_n": 128,
+        "predicted_ms": 1837.19,
+        "predicted_per_second": 69.13
+      }
+    }
+  ],
+  "vram_ded_peak_mb": 14885.0,
+  "gpu_shared_peak_mb": 772.0,
+  "adapter_ded_peak_mb": 15734.0,
+  "ws_peak_mb": 14793.0,
+  "avail_min_mb": 7589.0,
+  "committed_peak_mb": 31684.0,
+  "pages_in_peak": 802.0
+}

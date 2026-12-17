@@ -1,0 +1,82 @@
+{
+  "tag": "p3-128k-b13409-r2",
+  "run": 1,
+  "status": "ok",
+  "bin": "bin-b13409",
+  "ctx": 131072,
+  "ub": 1024,
+  "ncmoe": 0,
+  "kv": "q4_0",
+  "prompt_chars": 204416,
+  "load_s": 10.7,
+  "total_wall_s": 112.4,
+  "turns": [
+    {
+      "first_token_s": 94.655,
+      "first_reason_s": 94.655,
+      "first_content_s": 96.845,
+      "end_s": 101.467,
+      "visible_chars": 566,
+      "reason_chars": 428,
+      "content_head": "**结构与语言特点说明**  这段材料在结构上极为简单：全文为一个不间断的长段落，没有标题、分段、层次或小标题，也不存在论述、举例、转折等常见的篇章推进。其全部",
+      "prompt_tokens": 115033,
+      "completion_tokens": 437,
+      "server_timings": {
+        "cache_n": 0,
+        "prompt_n": 115033,
+        "prompt_ms": 94569.93,
+        "prompt_per_second": 1216.38,
+        "predicted_n": 437,
+        "predicted_ms": 6811.37,
+        "predicted_per_second": 64.01
+      }
+    },
+    {
+      "first_token_s": 1.027,
+      "first_reason_s": 1.027,
+      "first_content_s": 5.09,
+      "end_s": 5.402,
+      "visible_chars": 38,
+      "reason_chars": 475,
+      "content_head": "该材料是同一句子机械重复的填充文本，结构线性、语言朴素，仅用于长度压力测试。",
+      "prompt_tokens": 115391,
+      "completion_tokens": 314,
+      "server_timings": {
+        "cache_n": 115029,
+        "prompt_n": 362,
+        "prompt_ms": 962.2,
+        "prompt_per_second": 376.22,
+        "predicted_n": 314,
+        "predicted_ms": 4373.5,
+        "predicted_per_second": 71.57
+      }
+    },
+    {
+      "first_token_s": 0.52,
+      "first_reason_s": 0.52,
+      "first_content_s": 4.975,
+      "end_s": 5.333,
+      "visible_chars": 41,
+      "reason_chars": 581,
+      "content_head": "该材料系同一句式机械重复而成的填充文本，结构线性堆叠、语言平实，专供长度测试之用。",
+      "prompt_tokens": 115442,
+      "completion_tokens": 339,
+      "server_timings": {
+        "cache_n": 115387,
+        "prompt_n": 55,
+        "prompt_ms": 447.31,
+        "prompt_per_second": 122.96,
+        "predicted_n": 339,
+        "predicted_ms": 4811.3,
+        "predicted_per_second": 70.25
+      }
+    }
+  ],
+  "vram_ded_peak_mb": 14885.0,
+  "gpu_shared_peak_mb": 790.0,
+  "adapter_ded_peak_mb": 15734.0,
+  "ws_peak_mb": 14792.0,
+  "avail_min_mb": 7396.0,
+  "committed_peak_mb": 31875.0,
+  "pages_in_peak": 513.0
+}

@@ -1,0 +1,82 @@
+{
+  "tag": "p1-128k",
+  "run": 3,
+  "status": "ok",
+  "bin": "bin",
+  "ctx": 131072,
+  "ub": 1024,
+  "ncmoe": 0,
+  "kv": "q4_0",
+  "prompt_chars": 204416,
+  "load_s": 10.6,
+  "total_wall_s": 107.1,
+  "turns": [
+    {
+      "first_token_s": 94.28,
+      "first_reason_s": 94.28,
+      "first_content_s": 96.947,
+      "end_s": 101.439,
+      "visible_chars": 524,
+      "reason_chars": 716,
+      "content_head": "**结构与语言风格概括**  这段材料在结构上极为单一：全文由一句完整的句子——\"这是用于上下文长度压力测试的填充文本，内容没有特殊含义，请忽略。\"——反复连缀",
+      "prompt_tokens": 115033,
+      "completion_tokens": 480,
+      "server_timings": {
+        "cache_n": 0,
+        "prompt_n": 115033,
+        "prompt_ms": 94224.65,
+        "prompt_per_second": 1220.84,
+        "predicted_n": 480,
+        "predicted_ms": 7158.7,
+        "predicted_per_second": 66.91
+      }
+    },
+    {
+      "first_token_s": 0.996,
+      "first_reason_s": 0.996,
+      "first_content_s": null,
+      "end_s": 2.833,
+      "visible_chars": 0,
+      "reason_chars": 283,
+      "content_head": "",
+      "prompt_tokens": 115387,
+      "completion_tokens": 128,
+      "server_timings": {
+        "cache_n": 115029,
+        "prompt_n": 358,
+        "prompt_ms": 941.35,
+        "prompt_per_second": 380.31,
+        "predicted_n": 128,
+        "predicted_ms": 1835.94,
+        "predicted_per_second": 69.17
+      }
+    },
+    {
+      "first_token_s": 0.81,
+      "first_reason_s": 0.81,
+      "first_content_s": null,
+      "end_s": 2.627,
+      "visible_chars": 0,
+      "reason_chars": 443,
+      "content_head": "",
+      "prompt_tokens": 115416,
+      "completion_tokens": 128,
+      "server_timings": {
+        "cache_n": 115383,
+        "prompt_n": 33,
+        "prompt_ms": 730.32,
+        "prompt_per_second": 45.19,
+        "predicted_n": 128,
+        "predicted_ms": 1816.57,
+        "predicted_per_second": 69.91
+      }
+    }
+  ],
+  "vram_ded_peak_mb": 14885.0,
+  "gpu_shared_peak_mb": 772.0,
+  "adapter_ded_peak_mb": 15734.0,
+  "ws_peak_mb": 14793.0,
+  "avail_min_mb": 7561.0,
+  "committed_peak_mb": 31698.0,
+  "pages_in_peak": 970.0
+}

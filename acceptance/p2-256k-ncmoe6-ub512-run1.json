@@ -1,0 +1,82 @@
+{
+  "tag": "p2-256k-ncmoe6-ub512",
+  "run": 1,
+  "status": "ok",
+  "bin": "bin",
+  "ctx": 262144,
+  "ub": 512,
+  "ncmoe": 6,
+  "kv": "q4_0",
+  "prompt_chars": 204416,
+  "load_s": 10.6,
+  "total_wall_s": 145.5,
+  "turns": [
+    {
+      "first_token_s": 116.617,
+      "first_reason_s": 116.617,
+      "first_content_s": 128.811,
+      "end_s": 130.42,
+      "visible_chars": 104,
+      "reason_chars": 1110,
+      "content_head": "**结构特点**  这段材料呈现出极端的单一性与重复性：全文由同一句话——\"这是用于上下文长度压力测试的填充文本，内容没有特殊含义，请忽略。\"——逐句复制堆叠而",
+      "prompt_tokens": 115033,
+      "completion_tokens": 512,
+      "server_timings": {
+        "cache_n": 0,
+        "prompt_n": 115033,
+        "prompt_ms": 116564.14,
+        "prompt_per_second": 986.86,
+        "predicted_n": 512,
+        "predicted_ms": 13800.98,
+        "predicted_per_second": 37.03
+      }
+    },
+    {
+      "first_token_s": 0.82,
+      "first_reason_s": 0.82,
+      "first_content_s": 7.758,
+      "end_s": 8.295,
+      "visible_chars": 32,
+      "reason_chars": 544,
+      "content_head": "该材料由同一句反复堆叠，句式单一、无分段标题，结构极度扁平重复。",
+      "prompt_tokens": 115126,
+      "completion_tokens": 292,
+      "server_timings": {
+        "cache_n": 115029,
+        "prompt_n": 97,
+        "prompt_ms": 758.97,
+        "prompt_per_second": 127.8,
+        "predicted_n": 292,
+        "predicted_ms": 7474.37,
+        "predicted_per_second": 38.93
+      }
+    },
+    {
+      "first_token_s": 0.583,
+      "first_reason_s": 0.583,
+      "first_content_s": 5.949,
+      "end_s": 6.539,
+      "visible_chars": 35,
+      "reason_chars": 462,
+      "content_head": "该文本由同一语句反复叠加构成，句式划一、层次尽失，结构高度扁平而重复。",
+      "prompt_tokens": 115175,
+      "completion_tokens": 231,
+      "server_timings": {
+        "cache_n": 115122,
+        "prompt_n": 53,
+        "prompt_ms": 511.53,
+        "prompt_per_second": 103.61,
+        "predicted_n": 231,
+        "predicted_ms": 5954.76,
+        "predicted_per_second": 38.62
+      }
+    }
+  ],
+  "vram_ded_peak_mb": 14551.0,
+  "gpu_shared_peak_mb": 555.0,
+  "adapter_ded_peak_mb": 15392.0,
+  "ws_peak_mb": 14492.0,
+  "avail_min_mb": 7833.0,
+  "committed_peak_mb": 31356.0,
+  "pages_in_peak": 446.0
+}

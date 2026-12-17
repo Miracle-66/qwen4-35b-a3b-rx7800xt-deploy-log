@@ -1,0 +1,17 @@
+{
+  "prompt": "下面是一个 Python 仓库里的 calc.py 和会失败的 test_calc.py。请找出 bug 并修复，只输出修复后的 calc.py 完整代码（不要解释，不要输出测试文件）。\n\ncalc.py:\n~~~python\ndef binary_search(arr, target):\n    lo, hi = 0, len(arr) - 1\n    while lo < hi:\n        mid = (lo + hi) // 2\n        if arr[mid] < target:\n            lo = mid\n        else:\n            hi = mid\n    return lo if arr and arr[lo] == target else -1\n~~~\n\ntest_calc.py:\n~~~python\nfrom calc import binary_search\nassert binary_search([1, 3, 5, 7], 7) == 3\nassert binary_search([1, 3, 5, 7], 1) == 0\nassert binary_search([1, 3, 5, 7], 4) == -1\nprint(\"OK\")\n~~~",
+  "reasoning_head": "Bug: `lo = mid` should be `lo = mid + 1`, and `hi = mid` should be `hi = mid - 1`, with loop condition lo <= hi. Let's think carefully.\n\nStandard binary search:\n\n```python\ndef binary_search(arr, target):\n    lo, hi = 0, len(arr) - 1\n    while lo <= hi:\n        mid = (lo + hi) // 2\n        if arr[mid] == target:\n            return mid\n        if arr[mid] < target:\n            lo = mid + 1\n        e",
+  "content": "~~~python\ndef binary_search(arr, target):\n    lo, hi = 0, len(arr) - 1\n    while lo <= hi:\n        mid = (lo + hi) // 2\n        if arr[mid] == target:\n            return mid\n        if arr[mid] < target:\n            lo = mid + 1\n        else:\n            hi = mid - 1\n    return -1\n~~~",
+  "wall_s": 6.5,
+  "timings": {
+    "cache_n": 0,
+    "prompt_n": 244,
+    "prompt_ms": 1091.191,
+    "prompt_per_token_ms": 4.472094262295082,
+    "prompt_per_second": 223.6088824046386,
+    "predicted_n": 418,
+    "predicted_ms": 5441.167,
+    "predicted_per_token_ms": 13.048362110311752,
+    "predicted_per_second": 76.6379712293337
+  }
+}
