@@ -357,3 +357,81 @@ powershell -ExecutionPolicy Bypass -File C:\Project\Qwen\scripts\stop_server.ps1
 | 换新 Vulkan 构建 | ❌ b13409 无提升（decode 64.0 vs 67.0 t/s） |
 | 180–220K 真实长篇 + 质量确认 | ✅（实际 247K token）两问全对；⚠️ 但 32 GB 内存下 WS 20.6 GB、可用 1.78 GB、页读 3,024–26,321/s，已分页 |
 | 开 IDE/浏览器时的卡顿 | 未逐项实测（仅后台桌面）；247K token 下达 26,321 页/s 分页，预计有卡顿风险 |
+
+---
+
+## 14. 第三轮：Strata 0.2.33（Windows + RDNA3 HIP）实测与 128K/256K 对比
+
+社区评价 Strata 是 AMD 专用引擎（C++/HIP）且有官方 Windows 支持（RX 7700/7800/7900 在列）。本轮用无审查模型做 A/B：先证实本地 llama.cpp 用的 GSQ-RCO `Q2_K_XL` GGUF 不能被 Strata 识别（`strata models import` / `--model-path` 报 *"not a model size Strata knows"*；用硬链接改名冒充 UD-IQ3_XXS 也被识破），于是改用社区转换好的无审查 Strata 原生包 **SC117/Qwen4-35B-A3B-abliterated-Strata**。
+
+### 14.1 安装记录（本机 Windows 11）
+
+| 项目 | 值 |
+|---|---|
+| Strata Terminal | 0.2.33（build 0.1.83；内置 Python 3.12.15），装在 `%LOCALAPPDATA%\Strata\terminal\0.1.83`（`current` 为 junction） |
+| Control 包 | `strata-control-0.1.83-windows-x86_64.zip`，63,808,642 B，SHA256 `1fc43802429150967a2bcbe511162e4c9ae7ba058a46c331e453eddb69ba6382`（官方安装脚本单线程下载太慢，改用并行下载器下完校验后手动按脚本流程解压/建 junction；`strata update --check` 签名校验通过） |
+| 引擎（为 gfx1101 选中） | `0.1.83 windows-x86_64-hip-rdna3`（q4-lite）；资产 `strata-q4-lite-0.1.83-windows-x86_64-hip-rdna3.tar.gz`，277,446,072 B，SHA256 `234447c11aa8bace266602812cce9e5a74333c3dad81c35b6394ba81e930a71c`；用 `strata components install-file` 安装（官方校验签名并试启动通过） |
+| 模型包（无审查，SC117/Qwen4-35B-A3B-abliterated-Strata @ 3f9acd64） | `Qwen4-35B-A3B-Compact-abliterated.strata` 11,489,329,152 B（sha256 `38360e9a…`）+ `Qwen4-35B-A3B-PLE-Q4.gguf` 11,520,226,288 B（`2d98fe1c…`）+ `Qwen4-35B-A3B-MTP-ptq-e45bb9529f2e.strata` 375,226,368 B（`33251c4b…`）+ `tokenizer/`（tiktoken.model、tokenizer.json 等）。放于 `C:/Project/Qwen/strata-model` |
+| 识别结果 | `strata models import <dir> --plan` → "plausible"，作为用户自建 Qwen4-35B-A3B 套用 Compact 设置；`--custom-label Qwen4-Compact-abliterated`；API 模型 id `qwen4-35b-a3b-custom-qwen4-compact-abliterated` |
+| 加载/停止 | 启动约 1 分钟；`strata launch --stop` 停止；`--no-tui` 会把服务交给后台后返回 exit 0 |
+
+启动命令（128K 档；256K 只改 `--context 256k`）：
+```
+strata launch --model-path "C:/Project/Qwen/strata-model/Qwen4-35B-A3B-Compact-abliterated.strata" ^
+  --custom-label "Qwen4-Compact-abliterated" --data-dir "C:/Project/Qwen/strata-data" ^
+  --context 128k --vision off --tune skip --access local --port 8090 --yes --no-tui
+```
+
+### 14.2 Strata 128K 档：多轮与调参（同一 "西湖四季" 600-token 短提示 / 115K 三轮长测试）
+
+| 配置 / 轮次 | 首 token | 首个可见正文 | decode (t/s) | 备注 |
+|---|---|---|---|---|
+| MTP 开 · 刚加载后立刻测 r1 | 1.20 s | 8.20 s | 36.4 | 冷启动首请求（最初误以为"短输入更慢"的原因） |
+| MTP 开 · 稍等后 r1 / r2 / r3 | 0.87 / 0.08 / 0.08 s | 5.36 / 3.49 / 9.45 s | **44.3 → 55.8 → 58.6** | 热态短输出 52–59 |
+| `--mtp off` r1 / r2 | 0.89 / 0.08 s | 6.06 / 3.71 s | 44.0 → 57.2 | 仍跑内置轻量猜测（draft 30/77），无提速 |
+| `--tune quick` r1 / r2 | 0.86 / 0.08 s | 6.89 / 6.13 s | 45.3 → 57.6 | 自动调优无变化 |
+| `--effort low` r1 / r2 | 0.92 / 0.08 s | 4.57 / 1.87 s | 44.8 → 55.8 | 思考更短（137–357 字） |
+| `--effort off` r1 / r2 | 0.87 / 0.10 s（=首正文） | 0.87 / 0.10 s | 42.9 → 52.2 | 不思考，无 reasoning |
+| `--context 32k` r1 / r2 | 0.53 / 0.08 s | 7.32 / — | 51.7 → 58.4 | 降上下文不提速 |
+| **115K 长输入（128K 档）Turn1** | **74.80 s** | **77.77 s** | **48.2**（end 83.83 s；prefill 1,539 t/s） | draft 9/16 |
+| 115K Turn2 / Turn3 | 0.665 / 0.377 s | —（128 token 都是思考） | 48.8 / 49.3 | cache_n=115,029；prompt_n +330 / +33 |
+| 115K 资源峰值 | — | — | — | 专用显存 12,309 / 共享 1,696 / 全卡 13,454 MB；WS 11,031 MB；最低可用 9,911 MB；提交 31,796 MB；页读 6,719/s |
+
+- 结论：Strata 128K 冷首轮 43–45 t/s、热态 52–59 t/s、115K 48 t/s；比自己 llama.cpp 128K 慢 25–45%，但 prefill 快 26%（1,539 对 1,221 t/s）、显存/内存占用明显更低。
+- Qwen4 可用旋钮只有 `--mtp/--drafting/--draft`、`--effort`、`--ple`、`--context`、`--parallel`、`--thinking`；`--vram-budget-gib`、`--tier`、`--cpu-coexec`、`--turbo`、`--fast-kernels` 等帮助明确写的是 Ling-3.2-Air / Inkling / hy4-flash 专用，不适用于 Qwen4。
+
+### 14.3 Strata 256K 档：满窗可用（关键发现）
+
+`--context 256k` 被接受（Plan for 'Compact 256K'，模型无需再下载），`/health` 返回 `max_context: 262144`。
+
+| 测试 | 结果 |
+|---|---|
+| 短 600 token r1 / r2 | 41.9（冷）→ **52.4**（热）t/s；首 token 1.35 / 0.085 s |
+| 115K 三轮 Turn1 | 首 token **88.11 s**；首正文 **93.06 s**；end 100.0 s；prefill **1,306.6 t/s**；decode **43.1 t/s** |
+| 115K Turn2 / Turn3 | 首 token **0.887 s** / **0.479 s**（cache_n 115,029，prompt_n +345 / +33） |
+| 115K 资源峰值 | 专用显存 12,532 / 共享 1,696 / 全卡 13,597 MB；WS 11,035 MB；最低可用 **10,965 MB**；提交 31,837 MB；页读 **61/s** |
+| **247K 满窗《红楼梦》**（247,110 token，94% 窗口） | 首 token **190.91 s**；首正文 **193.18 s**；end 195.08 s；prefill **1,302.7 t/s**；decode **42.6 t/s**；completion 179；**两问全对**（密语：梨香院东厢房第三块青砖下面；石头：大荒山无稽崖青埂峰下） |
+| 247K 资源峰值 | 专用显存 12,564 / 共享 1,696 / 全卡 13,633 MB；**WS 12,806 MB**；**最低可用 9,361 MB**；提交 33,483 MB；**页读 64/s** |
+
+**同 247K 满窗 vs llama.cpp 256K 档（ncmoe6/ub1024/q4 KV，2 次）**：
+
+| 指标 | llama.cpp 256K 档 | Strata 256K 档 |
+|---|---|---|
+| 首 token | 248–256 s | **190.9 s**（−25%） |
+| 首可见正文 | 252–259 s | **193.2 s** |
+| prefill | 967–997 t/s | **1,303 t/s** |
+| decode | 31.3 t/s | **42.6 t/s**（+36%） |
+| 进程专用显存 / 共享 | 14,959 / 750 MB | 12,564 / 1,696 MB |
+| 进程内存峰值（WS） | 20.5–20.6 GB | **12.8 GB** |
+| 最低可用内存 | **1.6–1.8 GB** | **9.36 GB** |
+| 页读峰值 | 3,024–26,321/s（分页压制） | **64/s** |
+| 质量（密语 + 跨章问题） | 两问全对 | 两问全对 |
+
+**Strata 自身 128K → 256K 代价**：115K 首 token +18%（74.8→88.1 s）、prefill −15%（1,539→1,307 t/s）、decode −10–11%（48.2→43.1 t/s）、Turn2 0.665→0.887 s；显存/内存几乎不变。
+
+### 14.4 结论与分工
+
+- **≤128K 日常（代码 Agent、普通问答）**：继续用 **llama.cpp 128K 档**（短 78.7 t/s、115K 67.0 t/s、prefill 1,221 t/s）——吐字最快、无需额外引擎。
+- **>128K 长文 / 近满窗**：用 **Strata 256K（Compact-abliterated）**——首字快约 1 分钟、prefill 不掉速、decode 快 36%、内存省 7.7 GB、无分页（64/s），是这台 32GB 内存机器上 256K 唯一健康可用的路线。
+- 未采用/未测：Strata 官方模型（非无审查）；SC117 `UD-IQ4_XS-abliterated`（32GB，4-bit 质量更高但预计更慢，未下载）；`--mtp off` → 内建猜测仍在，实际吐字是正常行为。
+- 本轮 Strata 原始结果 19 份在 `strata/*.json`，采样脚本在 `acceptance/scripts/strata_long_bench.ps1`。
